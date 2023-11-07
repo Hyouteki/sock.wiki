@@ -39,8 +39,8 @@ _ := swap(pair(f(x), lim(h, y, f(h)))) {
 } dump
 ```
 ### Special names
-1. `_` is a special `expr_name`. If you name your shape _, it will not store resulting expression.<br> Meant for use-and-throw expressions which you don't want to preserve.
-2. `?` is a special `rule_name`. If you name your rule ?, sock will apply every rule to the expression if it matches the pattern to that rule.<br> It can only be used with the `all` expression modifier.
+1. `_` is a special `expr_name`. If you name your shape _, it will not store resulting expression. Meant for use-and-throw expressions which you don't want to preserve.
+2. `?` is a special `rule_name`. If you name your rule ?, sock will apply every rule to the expression if it matches the pattern to that rule. It can only be used with the `all` expression modifier.
 
 ### Expr_mod
 1. `all`: It will apply the rule recursively to the expression and every subexpression if they matches the pattern.
