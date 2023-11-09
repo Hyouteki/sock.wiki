@@ -25,17 +25,19 @@ Shapes are the most important operations in **sock**. It transforms the expressi
 ### Syntax
 ``` soq
 <expr_name:[a-z0-9A-Z]> := <expr:Expr> {
-   <rule_name:[a-z0-9A-Z] | <expr_mod:Expr_Mod>
+   <rule_name:[a-z0-9A-Z] | <expr_mod:Expr_Mod>;
+   ...
 } <mod:Mod>
 ```
 ### Example
 ``` soq
 expr := swap(pair(a, b)) {
-    swap | over
+    swapPair | over;
 } dump
 
 _ := swap(pair(f(x), lim(h, y, f(h)))) {
-    ? | all
+    limit | all ;
+    ?     | over;
 } dump
 ```
 ### Special names
