@@ -51,3 +51,10 @@ _ := swap(pair(f(x), lim(h, y, f(h)))) {
 ### Mod
 1. `void`: Similar to Python's pass it does nothing but required to complete the syntax.
 2. `dump`: Dump the expression to stdout.
+
+## Miscellaneous
+### Comments
+``` soq
+# this is a comment
+rule := a = a # this is an inline comment
+``` 
