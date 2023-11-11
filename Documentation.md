@@ -51,6 +51,20 @@ _ := swap(pair(f(x), lim(h, y, f(h)))) {
 ### Mod
 1. `void`: Similar to Python's pass it does nothing but required to complete the syntax.
 2. `dump`: Dump the expression to stdout.
+3. `$dump`: Dump the value of expression to stdout.
+
+## Macros
+Useful for making a shorthand for a big piece of code.
+### Syntax
+``` soq
+@<macro_name:[a-z0-9A-Z]> := <anything>
+```
+### Example
+``` soq
+@add := {add | all; add0 | all;}
+```
+On of the use case for this is `_ := add(@1, @2) @add $dump`<br>
+`@add` Expands to `{add | all; add0 | all;}` at runtime.<br>
 
 ## Miscellaneous
 ### Comments
